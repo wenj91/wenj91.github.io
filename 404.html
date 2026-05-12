@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.28" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      [data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+    </style>
+    <script>
+      const useChoice = localStorage.getItem('vuepress-color-scheme')
+      const systemStatus =
+        'matchMedia' in window
+          ? window.matchMedia('(prefers-color-scheme: dark)').matches
+          : false
+
+      if (useChoice === 'light') {
+        document.documentElement.dataset.theme = 'light'
+      } else if (useChoice === 'dark' || systemStatus) {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+    <title>My Blog</title><meta name="description" content="A personal blog powered by VuePress">
+    <link rel="preload" href="/assets/style-CAghB30Z.css" as="style"><link rel="stylesheet" href="/assets/style-CAghB30Z.css">
+    <link rel="modulepreload" href="/assets/app-D7KSUVUc.js"><link rel="modulepreload" href="/assets/404.html-D3VTO75L.js">
+    <link rel="prefetch" href="/assets/vuepress-build-CtPyP5TD.js" as="script"><link rel="prefetch" href="/assets/deploying-to-github-pages-CDlOHA4O.js" as="script"><link rel="prefetch" href="/assets/how-to-use-the-markdown-editor-CXk301KI.js" as="script"><link rel="prefetch" href="/assets/posts-BbQ8YtQX.js" as="script"><link rel="prefetch" href="/assets/welcome-to-vuepress-blog-BETZSk9Q.js" as="script"><link rel="prefetch" href="/assets/tags-ksba8WOQ.js" as="script">
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container" vp-container data-v-0aedc4e3><main class="page" data-v-0aedc4e3><div vp-content data-v-0aedc4e3><h1 data-v-0aedc4e3>404</h1><blockquote data-v-0aedc4e3>There&#39;s nothing here.</blockquote><a class="route-link" href="/" data-v-0aedc4e3>Take me home</a></div></main></div><!--[--><!----><!--]--><!--]--></div>
+    <script type="module" src="/assets/app-D7KSUVUc.js" defer></script>
+  </body>
+</html>
